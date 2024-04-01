@@ -1,4 +1,4 @@
-* **[English](https://github.com/NGSpace/hudder/wiki)**
+* [**English**](https://github.com/NGSpace/hudder/wiki)
      * **[Create a Hud](https://github.com/NGSpace/hudder/wiki#create-a-hud)**
      * **[Sections](https://github.com/NGSpace/hudder/wiki#sections)**
      * **[Variables](https://github.com/NGSpace/hudder/wiki#basic-variables-fps-memory-usage-etc)**
