@@ -62,12 +62,12 @@ Math - `{math_result=fps+10+math_result}` will do as you could've guessed. use *
 you can use `;[method], and, it's, parameters;` to call builtin methods. they are built similar to conditions except the parameters are not predefinied and can be variables (which can be changed as specified in the section above).
 
 List of methods (not full list) (Note: [] parameters are required, <> parameters are optional):
-`;selectedslot, [x position on screen], [y position on screen], <scale>;`
-`;helmet, [x position on screen], [y position on screen], <scale>;`
-`;chestplate, [x position on screen], [y position on screen], <scale>;`
-`;leggings, [x position on screen], [y position on screen], <scale>;`
-`;boots, [x position on screen], [y position on screen], <scale>;`
-`;load, [hudder file];`
+```;selectedslot, [x position on screen], [y position on screen], <scale>;```
+```;helmet, [x position on screen], [y position on screen], <scale>;```
+```;chestplate, [x position on screen], [y position on screen], <scale>;```
+```;leggings, [x position on screen], [y position on screen], <scale>;```
+```;boots, [x position on screen], [y position on screen], <scale>;```
+```;load, [hudder file];`
 
 ## Advanced conditions and while loops
 
