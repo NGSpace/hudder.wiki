@@ -6,4 +6,5 @@
      * **[Variables - Advanced](https://github.com/NGSpace/hudder/wiki#advanced-variables)**
      * **[Inventory management and methods](https://github.com/NGSpace/hudder/wiki#inventory-management-and-methods)**
      * **[Advanced conditions and while loops](https://github.com/NGSpace/hudder/wiki#advanced-conditions-and-while-loops)**
+     * **[JavaScript](https://github.com/NGSpace/hudder/wiki/JavaScript)**
  * **[Русский](https://github.com/NGSpace/hudder/wiki/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9)**
