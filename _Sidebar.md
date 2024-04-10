@@ -1,3 +1,4 @@
+<strong>
 * [**English**](https://github.com/NGSpace/hudder/wiki)
      * **[Create a Hud](https://github.com/NGSpace/hudder/wiki#create-a-hud)**
      * **[Sections](https://github.com/NGSpace/hudder/wiki#sections)**
@@ -8,3 +9,4 @@
      * **[Advanced conditions and while loops](https://github.com/NGSpace/hudder/wiki#advanced-conditions-and-while-loops)**
      * **[JavaScript](https://github.com/NGSpace/hudder/wiki/JavaScript)**
  * **[Русский](https://github.com/NGSpace/hudder/wiki/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9)**
+</strong>
