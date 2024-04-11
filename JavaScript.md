@@ -19,6 +19,20 @@ bottomright()
 createElements()
 ```
 
+The following builtin functions can be used:
+
+| Function | Description | Return type | Notes |
+| -------- | ----------- | ----------- | ----- |
+| log(Any object) | Writes to the game console | None
+| warn(Any object) | Writes to the game console | None
+| error(Any object) | Writes to the game console | None
+| alert(Any object) | Sends a message to the player | None
+| getVal(String variable) | Returns the variable with the given name (ex. fps, key_h) | Any
+| getNumber(String variable) | Returns the Number variable with the given name | Number
+| getString(String variable) | Returns the String variable with the given name | String
+| getBoolean(String variable) | Returns the Boolean variable with the given name | Boolean
+| setVal(String variable, Any Object) | Sets the variable with the given name to the given object | None
+
 use the builtin getVal(string) and setVal(string, object) function to get and set variables. (setVal should only be used to interact with other compilers or files)
 
 Example:
@@ -30,4 +44,4 @@ function topleft() {
 }
 ```
 
-more documentation will come out tomorrow~ish since it's 00:30am rn and I got school.
+more documentation will come out sometime soon.
