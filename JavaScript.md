@@ -1,22 +1,41 @@
 Want to use javascript? simple!
+> [!IMPORTANT]
+> Make sure to go into the advanced options tab, enabled javascript and change the compiler type to "js" and make sure your hudder file is valid javascript!
 
-Go into the advanced options tab, enabled javascript and change the compiler type to "js" and make sure your hudder file is valid javascript!
+> [!NOTE]
+> You'll need a
 
-Sections? Functions!
-each section has it's own function which must return a string!
-Example:
+## Sections? Functions!
+### each section has it's own function which must return a string! Example:
 ```js
 function topleft() {
   return "this will appear in the top left section!";
 }
+function bottomleft() {
+  return "this in the bottom left!";
+}
+function topright() {
+  return "this in the top right!";
+}
+function bottomright() {
+  return "this in the bottom right!";
+}
 ```
-The functions will be executed in the following order:
+### The functions will be executed in the following order:
 ```js
 topleft()
 bottomleft()
 topright()
 bottomright()
 createElements()
+```
+
+### to change the size of a section just make a global variable with the section's name + "scale". Example:
+```js
+var topleftscale = 2;
+var bottomleftscale = 2;
+var toprightscale = 2;
+var bottomrightscale = 2;
 ```
 
 ## The following builtin functions can be used:
@@ -40,10 +59,7 @@ createElements()
 | `drawText(Number x, Number y, String text, Number scale, Number color, Boolean shadow)` | Draws text on the screen with the provided scale and color. if shadow is true then a shadow will also be drawn regardless of the option selected in hudder's settings. | None
 | `compile(String filename, String compilertype)` | Compiles the file with the specified compilertype (or the javascript compiler if none is specified), returns the compile results and adds the elements created by the file. | CompileResult | CompileResult has the following properties {String topleft,<br>String bottomleft,<br>String topright,<br>String bottomright,<br>Number topleftscale,<br>Number bottomleftscale,<br>Number toprightscale,<br>Number bottomrightscale}
 
-
-use the builtin getVal(string) and setVal(string, object) function to get and set variables. (setVal should only be used to interact with other compilers or files)
-
-Example:
+Here is a simple Example:
 ```js
 function topleft() {
   let fps = getVal("fps");
