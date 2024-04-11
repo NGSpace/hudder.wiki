@@ -2,8 +2,8 @@ Want to use javascript? simple!
 > [!IMPORTANT]
 > Make sure to go into the advanced options tab, enabled javascript and change the compiler type to "js" and make sure your hudder file is valid javascript!
 
-> [!NOTE]
-> You'll need a
+> [!TIP]
+> You'll probably need a basic understanding of programming and JavaScript to understand the following.
 
 ## Sections? Functions!
 ### each section has it's own function which must return a string! Example:
