@@ -5,6 +5,9 @@ Want to use javascript? simple!
 > [!TIP]
 > You'll probably need a basic understanding of programming and JavaScript to understand the following.
 
+> [!WARNING]
+> JavaScript gives you almost full contol over performance!
+
 ## Sections? Functions!
 ### each section has it's own function which must return a string! Example:
 ```js
