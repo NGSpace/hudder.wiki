@@ -19,7 +19,7 @@ bottomright()
 createElements()
 ```
 
-##The following builtin functions can be used:
+## The following builtin functions can be used:
 
 | Function | Description | Return type | Notes |
 | --- | --- | --- | --- |
