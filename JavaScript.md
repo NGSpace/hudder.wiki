@@ -36,6 +36,7 @@ The following builtin functions can be used:
 | `drawSlot(Number slot, Number x, Number y, Number scale, Boolean showcount)` | Draws the item from the slot provided on the provided X, Y positions on screen with the scale provided. will also draw durability and item count if showcount is true. | None | Can be used alongside getVal("selectedslot") to draw the item the player is holding
 | `drawSlot(Number slot, Number x, Number y, Number scale, Boolean showcount)` | Draws the armor from the slot provided on the provided X, Y positions on screen with the scale provided. will also draw durability if showcount is true. | None | 0 for boots, 1 for leggings, 2 for chestplate and 3 for helmet
 | `drawOffhand(Number x, Number y, Number scale, Boolean showcount)` | Draws the item held in the offhand on the provided X, Y positions on screen with the scale provided. will also draw durability and item-count if showcount is true. | None
+| `drawText(Number x, Number y, String text, Number scale, Number color, Boolean shadow)` | Draws text on the screen with the provided scale and color. if shadow is true then a shadow will also be drawn regardless of the option selected in hudder's settings | None
 
 use the builtin getVal(string) and setVal(string, object) function to get and set variables. (setVal should only be used to interact with other compilers or files)
 
