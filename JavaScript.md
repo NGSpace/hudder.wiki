@@ -22,7 +22,7 @@ createElements()
 The following builtin functions can be used:
 
 | Function | Description | Return type | Notes |
-| -------- | ----------- | ----------- | ----- |
+| --- | --- | --- | --- |
 | `log(Any object)` | Writes to the game console | None
 | `warn(Any object)` | Writes to the game console | None
 | `error(Any object)` | Writes to the game console | None
