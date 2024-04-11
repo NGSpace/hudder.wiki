@@ -32,8 +32,8 @@ The following builtin functions can be used:
 | `getString(String variable)` | Returns the String variable with the given name | String
 | `getBoolean(String variable)` | Returns the Boolean variable with the given name | Boolean
 | `setVal(String variable, Any Object)` | Sets the variable with the given name to the given object | None
-| `drawItem(String itemid, Number x, Number y, Number scale,)` | Draws the item with the provided itemid on the provided X, Y positions on screen with the scale provided.
-| `drawSlot(Number slot, Number x, Number y, Number scale, Boolean showcount)` | Draws the item from the slot provided on the provided X, Y positions on screen with the scale provided. will also draw durability and item count if showcount is true.
+| `drawItem(String itemid, Number x, Number y, Number scale,)` | Draws the item with the provided itemid on the provided X, Y positions on screen with the scale provided. | None
+| `drawSlot(Number slot, Number x, Number y, Number scale, Boolean showcount)` | Draws the item from the slot provided on the provided X, Y positions on screen with the scale provided. will also draw durability and item count if showcount is true. | None | Can be used alongside getVal("selectedslot") to draw the item the player is holding
 
 use the builtin getVal(string) and setVal(string, object) function to get and set variables. (setVal should only be used to interact with other compilers or files)
 
