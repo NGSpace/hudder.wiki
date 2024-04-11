@@ -111,4 +111,4 @@ Here is a working example of both (Please do not use this):
 Magnificent, isn't it? Looks like I peaked early when I came up with this piece of art.
 
 
-#[JavaScript](https://github.com/NGSpace/hudder/wiki/JavaScript)
+# [JavaScript](https://github.com/NGSpace/hudder/wiki/JavaScript)
