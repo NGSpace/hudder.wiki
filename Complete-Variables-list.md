@@ -72,13 +72,21 @@ maxhealth / maxhp - The maximum health of the player
 
 
 
-//Other player information
+//Player position
 dxpos / dx - The X position of the player (with decimal point)
 dypos / dy - The Y position of the player (with decimal point)
 dzpos / dz - The Z position of the player (with decimal point)
 xpos / x - The X position of the player (Without decimal point)
 ypos / y - The X position of the player (Without decimal point)
 zpos / z - The X position of the player (Without decimal point)
+
+
+
+//Player rotation
+dpitch - The pitch (with decimal point)
+dyaw - The yaw (with decimal point)
+pitch - The pitch (without decimal point)
+yaw - The yaw (without decimal point)
 
 
 
@@ -101,6 +109,7 @@ chunks - The number of chunks loaded
 light - The current light level
 blocklight / block_light - The current block light level
 skylight / sky_light - The current sky light level
+world_time / worldtime - The current time of day
 
 
 
