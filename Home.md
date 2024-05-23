@@ -1,4 +1,7 @@
-> ##  Русский: https://github.com/NGSpace/hudder/wiki/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9
+## [Русский](https://github.com/NGSpace/hudder/wiki/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9)
+
+> [!NOTE]
+> FULL VARIABLE LIST FOUND [HERE](https://github.com/NGSpace/hudder/wiki/Complete-Variables-list)
 
 Welcome to the hudder wiki!
 
@@ -32,7 +35,7 @@ you can skip to the "Inventory management and "methods"" section to learn more a
 
 Let's say you want to add some real basic stuff like an fps count and all that stuff, well it's pretty simple! all you need to do is write the name of the variable between curly brackets and Hudder will do the rest! (Ex. `{fps}`, `{used_memory}` etc.)
 
-A full list of variables will be available soon!
+A full list of variables can be bound [here](https://github.com/NGSpace/hudder/wiki/Complete-Variables-list)!
 
 ## Basic conditions
 
@@ -55,7 +58,7 @@ Let's do this one quickly:
 
 Setting custom variable values - `{variable=10}` will set `{variable}` to 10. `{var=fps}` will set var to your fps count.
 
-Math - `{math_result=fps+10+math_result}` will do as you could've guessed. use * for multiplications, / for divisions and ^ for powers.
+Math - `{math_result=fps+10+math_result}` will do as you could've guessed. use * for multiplications, / for divisions, ^ for powers and % for remainder.
 
 ## Inventory management and "methods"
 
