@@ -3,13 +3,16 @@
 
 ***
 
-<h1 class="border-bottom: none;"> <a href="https://github.com/NGSpace/hudder/wiki/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9"> Русский</a> <a href="https://github.com/NGSpace/hudder/wiki)">English</a></h1>
+<h1 class="none"> <a href="https://github.com/NGSpace/hudder/wiki/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9"> Русский</a> <a href="https://github.com/NGSpace/hudder/wiki)">English</a></h1>
 
 ***
 
 Welcome to the hudder wiki!
 
+***
 # Here is a tutorial on how to make your own hud
+
+<br/>
 
 ## Creating the hud
 
@@ -21,6 +24,8 @@ Step 3 - Open Hudder's options menu and make sure that the "main file" option is
 
 Step 4 - Start writing your hud!
 
+<br />
+
 # Actually writing the hud
 
 ## Character escaping and Color Codes
@@ -29,17 +34,23 @@ Most of what you'll write will probably be normal text, variables, conditions et
 
 Color codes work as minecraft intended.
 
+<br />
+
 ## Text sections
 
 You want to put text in the bottom right corner instead of top left? no problemo! use sections like `;bottomright;` (note that only text after it is written will be affected)
 
 you can skip to the "Inventory management and "methods"" section to learn more about sections
 
+<br />
+
 ## Basic variables (fps, memory usage etc)
 
 Let's say you want to add some real basic stuff like an fps count and all that stuff, well it's pretty simple! all you need to do is write the name of the variable between curly brackets and Hudder will do the rest! (ex. `{fps}`, `{used_memory}` etc.)
 
 A full list of variables can be found [here](https://github.com/NGSpace/hudder/wiki/Complete-Variables-list)!
+
+<br />
 
 ## Basic conditions
 
@@ -55,6 +66,8 @@ Want some examples? well here ya go!
 
 ```%is_slime, "Slime chunk!"%``` - This will show "Slime chunk!" if you are standing inside a slime chunk.
 
+<br />
+
 ## Advanced Variables
 
 This one is really advanced and most casual users probably won't use it but it is still quite useful:
@@ -62,6 +75,8 @@ This one is really advanced and most casual users probably won't use it but it i
 Setting custom variable values - `{variable=10}` will set `{variable}` to 10. `{var=fps}` will set var to your fps count.
 
 Math - `{math_result=fps+10+math_result}` will do as you could've guessed. use * for multiplications, / for divisions, ^ for powers and % for remainder.
+
+<br />
 
 ## Inventory management and "methods"
 
@@ -78,6 +93,8 @@ List of methods (not full list) (Note: [] parameters are required, <> parameters
 ;slot, [Slot number] , [x position on screen], [y position on screen], <scale>;
 ;load, [hudder file];
 ```
+
+<br />
 
 ## Advanced conditions and while loops
 
@@ -112,5 +129,7 @@ Here is a working example of both (Please do not use this, it will crash your pc
 
 Magnificent, isn't it? Looks like I peaked early when I came up with this piece of art.
 
+
+***
 
 # [JavaScript](https://github.com/NGSpace/hudder/wiki/JavaScript)
