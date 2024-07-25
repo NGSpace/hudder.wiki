@@ -28,6 +28,10 @@ Step 4 - Start writing your hud!
 
 # Actually writing the hud
 
+## Normal text
+
+You just write it, writing "words are beautiful" in the file will show "words are beautiful" in game.
+
 ## Character escaping and Color Codes
 
 Most of what you'll write will probably be normal text, variables, conditions etc. But in some cases you'll want to use reserved characters (';','%','#','&','{') as normal text (ex. you want to use '%' without Hudder considering it a condition). In those cases you'll need to add a backslash before the character (ex. '\%').
