@@ -2,7 +2,7 @@
 
 
 
-> [!IMPORTANT]
+> [!CAUTION]
 > Wiki has moved to https://ngspace.github.io/wiki
 
 
