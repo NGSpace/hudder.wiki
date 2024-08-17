@@ -1,3 +1,15 @@
+
+
+
+
+> [!IMPORTANT]
+> Wiki has moved to https://ngspace.github.io/wiki
+
+
+***
+
+
+
 > [!NOTE]
 > FULL VARIABLE LIST FOUND [HERE](https://github.com/NGSpace/hudder/wiki/Complete-Variables-list)
 
